@@ -1,0 +1,10 @@
+{
+  "id": "media-tracker",
+  "name": "Media Tracker",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Track movies, series, books and other media in your vault.",
+  "author": "Nijraj Gelani",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
